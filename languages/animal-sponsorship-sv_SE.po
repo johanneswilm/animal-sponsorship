@@ -1,0 +1,1082 @@
+# Swedish translation for Animal Sponsorship Plugin
+# Copyright (C) 2024 4H Sweden
+# This file is distributed under the same license as the Animal Sponsorship package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Animal Sponsorship 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/4h-sweden/animal-sponsorship\n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: 2024-01-01 12:00+0000\n"
+"Last-Translator: 4H Sweden <info@4h.se>\n"
+"Language-Team: Swedish\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.0\n"
+
+#: animal-sponsorship.php:97
+msgid "Animals"
+msgstr "Djur"
+
+#: animal-sponsorship.php:99
+msgid "Animal"
+msgstr "Djur"
+
+#: animal-sponsorship.php:100
+msgid "Add New Animal"
+msgstr "Lägg till nytt djur"
+
+#: animal-sponsorship.php:101
+msgid "Add New Animal"
+msgstr "Lägg till nytt djur"
+
+#: animal-sponsorship.php:102
+msgid "Edit Animal"
+msgstr "Redigera djur"
+
+#: animal-sponsorship.php:103
+msgid "New Animal"
+msgstr "Nytt djur"
+
+#: animal-sponsorship.php:104
+msgid "View Animal"
+msgstr "Visa djur"
+
+#: animal-sponsorship.php:105
+msgid "Search Animals"
+msgstr "Sök djur"
+
+#: animal-sponsorship.php:106
+msgid "No animals found"
+msgstr "Inga djur hittades"
+
+#: animal-sponsorship.php:107
+msgid "No animals found in trash"
+msgstr "Inga djur hittades i papperskorgen"
+
+#: animal-sponsorship.php:125
+msgid "Animal Details"
+msgstr "Djurdetaljer"
+
+#: animal-sponsorship.php:140
+msgid "Species"
+msgstr "Art"
+
+#: animal-sponsorship.php:146
+msgid "Birth Date"
+msgstr "Födelsedatum"
+
+#: animal-sponsorship.php:174
+msgid "Current age: %s"
+msgstr "Nuvarande ålder: %s"
+
+#: animal-sponsorship.php:179
+msgid "Sponsorship Year"
+msgstr "Sponsringsår"
+
+#: animal-sponsorship.php:146
+msgid "Age"
+msgstr "Ålder"
+
+#: animal-sponsorship.php:152
+msgid "Sponsorship Price (SEK)"
+msgstr "Sponsringspris (SEK)"
+
+#: animal-sponsorship.php:158
+msgid "Sponsored"
+msgstr "Sponsrad"
+
+#: animal-sponsorship.php:164
+msgid "Sponsor Name"
+msgstr "Sponsornamn"
+
+#: animal-sponsorship.php:170
+msgid "Sponsor Type"
+msgstr "Sponsortyp"
+
+#: animal-sponsorship.php:173
+msgid "Select Type"
+msgstr "Välj typ"
+
+#: animal-sponsorship.php:174
+msgid "Individual"
+msgstr "Privatperson"
+
+#: animal-sponsorship.php:175
+msgid "Family"
+msgstr "Familj"
+
+#: animal-sponsorship.php:176
+msgid "Company"
+msgstr "Företag"
+
+#: animal-sponsorship.php:244
+msgid "Loading..."
+msgstr "Laddar..."
+
+#: animal-sponsorship.php:245
+msgid "An error occurred. Please try again."
+msgstr "Ett fel uppstod. Vänligen försök igen."
+
+#: animal-sponsorship.php:246
+msgid "Sponsorship request created successfully!"
+msgstr "Sponsringsförfrågan skapad framgångsrikt!"
+
+#: animal-sponsorship.php:338
+msgid "Please fill in all required fields."
+msgstr "Vänligen fyll i alla obligatoriska fält."
+
+#: animal-sponsorship.php:344
+msgid "This animal is already sponsored."
+msgstr "Detta djur är redan sponsrat."
+
+#: animal-sponsorship.php:378
+msgid "Failed to create sponsorship record."
+msgstr "Misslyckades med att skapa sponsringspost."
+
+#: animal-sponsorship.php:395
+msgid "Sponsorship request created! Please complete payment using the QR code."
+msgstr "Sponsringsförfrågan skapad! Vänligen slutför betalningen med QR-koden."
+
+#: animal-sponsorship.php:404
+msgid "Insufficient permissions."
+msgstr "Otillräckliga behörigheter."
+
+#: animal-sponsorship.php:427
+msgid "Sponsorship not found."
+msgstr "Sponsring hittades inte."
+
+#: animal-sponsorship.php:438
+msgid "Payment verified and sponsorship confirmed!"
+msgstr "Betalning verifierad och sponsring bekräftad!"
+
+#. Plugin Name of the plugin
+msgid "4H Animal Sponsorship"
+msgstr "4H Djursponsring"
+
+#. Description of the plugin
+msgid "A WordPress plugin for managing animal sponsorships at 4H farms in Sweden. Allows visitors to sponsor animals with SWISH payments."
+msgstr "Ett WordPress-tillägg för att hantera djursponsringar på 4H-gårdar i Sverige. Låter besökare sponsra djur med SWISH-betalningar."
+
+#: includes/class-swish-qr.php:47
+msgid "Animal sponsorship #%d - 4H Farm"
+msgstr "Djursponsring #%d - 4H-gård"
+
+#: includes/class-swish-qr.php:141
+msgid "1. Open the SWISH app on your phone"
+msgstr "1. Öppna SWISH-appen på din telefon"
+
+#: includes/class-swish-qr.php:142
+msgid "2. Scan the QR code or enter the payment details manually"
+msgstr "2. Skanna QR-koden eller ange betalningsuppgifterna manuellt"
+
+#: includes/class-swish-qr.php:143
+msgid "3. Confirm the payment in your SWISH app"
+msgstr "3. Bekräfta betalningen i din SWISH-app"
+
+#: includes/class-swish-qr.php:144
+msgid "4. Your sponsorship will be confirmed once payment is received"
+msgstr "4. Din sponsring kommer att bekräftas när betalningen mottagits"
+
+#: includes/class-animal-manager.php:334
+msgid "Price (SEK)"
+msgstr "Pris (SEK)"
+
+#: includes/class-animal-manager.php:336
+msgid "Sponsor"
+msgstr "Sponsor"
+
+#: includes/class-animal-manager.php:356
+msgid "Yes"
+msgstr "Ja"
+
+#: includes/class-animal-manager.php:358
+msgid "No"
+msgstr "Nej"
+
+#: includes/class-animal-manager.php:369
+msgid "Individual Sponsor"
+msgstr "Privatperson"
+
+#: includes/class-animal-manager.php:370
+msgid "Family Sponsor"
+msgstr "Familj"
+
+#: includes/class-animal-manager.php:371
+msgid "Corporate Sponsor"
+msgstr "Företagssponsor"
+
+#: includes/class-sponsorship-manager.php:45
+msgid "%d year"
+msgid_plural "%d years"
+msgstr[0] "%d år"
+msgstr[1] "%d år"
+
+#: includes/class-animal-manager.php:298
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d månad"
+msgstr[1] "%d månader"
+
+#: includes/class-animal-manager.php:302
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d dag"
+msgstr[1] "%d dagar"
+
+#: includes/class-animal-manager.php:390
+msgid "Year"
+msgstr "År"
+
+#: includes/class-sponsorship-manager.php:45
+msgid "Field %s is required."
+msgstr "Fältet %s är obligatoriskt."
+
+#: includes/class-sponsorship-manager.php:52
+msgid "Invalid animal ID."
+msgstr "Ogiltigt djur-ID."
+
+#: includes/class-sponsorship-manager.php:58
+msgid "This animal is already sponsored."
+msgstr "Detta djur är redan sponsrat."
+
+#: includes/class-sponsorship-manager.php:62
+msgid "Invalid email address."
+msgstr "Ogiltig e-postadress."
+
+#: includes/class-sponsorship-manager.php:68
+msgid "Invalid sponsor type."
+msgstr "Ogiltig sponsortyp."
+
+#: includes/class-sponsorship-manager.php:79
+msgid "You have already created a sponsorship for this animal."
+msgstr "Du har redan skapat en sponsring för detta djur."
+
+#: includes/class-sponsorship-manager.php:97
+msgid "Failed to create sponsorship record."
+msgstr "Misslyckades med att skapa sponsringspost."
+
+#: includes/class-sponsorship-manager.php:180
+msgid "Sponsorship not found."
+msgstr "Sponsring hittades inte."
+
+#: includes/class-sponsorship-manager.php:184
+msgid "Payment already confirmed."
+msgstr "Betalning redan bekräftad."
+
+#: includes/class-sponsorship-manager.php:189
+msgid "This animal has already been sponsored by someone else."
+msgstr "Detta djur har redan sponsrats av någon annan."
+
+#: includes/class-sponsorship-manager.php:204
+msgid "Failed to update sponsorship status."
+msgstr "Misslyckades med att uppdatera sponsringsstatus."
+
+#: includes/class-sponsorship-manager.php:236
+msgid "Cannot delete animal with active sponsorship."
+msgstr "Kan inte ta bort djur med aktiv sponsring."
+
+#: includes/class-sponsorship-manager.php:248
+msgid "Failed to cancel sponsorship."
+msgstr "Misslyckades med att avbryta sponsring."
+
+#: includes/class-sponsorship-manager.php:310
+msgid "[%s] New Animal Sponsorship Request"
+msgstr "[%s] Ny förfrågan om djursponsring"
+
+#: includes/class-sponsorship-manager.php:312
+msgid "A new sponsorship request has been received:\n\n"
+msgstr "En ny sponsringsförfrågan har mottagits:\n\n"
+
+#: includes/class-sponsorship-manager.php:313
+msgid "Animal: %s\n"
+msgstr "Djur: %s\n"
+
+#: includes/class-sponsorship-manager.php:314
+msgid "Sponsor: %s (%s)\n"
+msgstr "Sponsor: %s (%s)\n"
+
+#: includes/class-sponsorship-manager.php:315
+msgid "Email: %s\n"
+msgstr "E-post: %s\n"
+
+#: includes/class-sponsorship-manager.php:316
+msgid "Amount: %s SEK\n\n"
+msgstr "Belopp: %s SEK\n\n"
+
+#: includes/class-sponsorship-manager.php:317
+msgid "Please verify the payment and confirm the sponsorship in the admin panel:\n%s"
+msgstr "Vänligen verifiera betalningen och bekräfta sponsringen i adminpanelen:\n%s"
+
+#: includes/class-sponsorship-manager.php:329
+msgid "[%s] Sponsorship Request Received"
+msgstr "[%s] Sponsringsförfrågan mottagen"
+
+#: includes/class-sponsorship-manager.php:331
+msgid "Dear %s,\n\n"
+msgstr "Bästa %s,\n\n"
+
+#: includes/class-sponsorship-manager.php:332
+msgid "Thank you for your interest in sponsoring %s!\n\n"
+msgstr "Tack för ditt intresse att sponsra %s!\n\n"
+
+#: includes/class-sponsorship-manager.php:333
+msgid "We have received your sponsorship request. Please complete the payment of %s SEK using the SWISH QR code provided.\n\n"
+msgstr "Vi har mottagit din sponsringsförfrågan. Vänligen slutför betalningen på %s SEK med den medföljande SWISH QR-koden.\n\n"
+
+#: includes/class-sponsorship-manager.php:334
+msgid "Once we verify your payment, your name will be displayed next to the animal and you will receive a confirmation email.\n\n"
+msgstr "När vi verifierat din betalning kommer ditt namn att visas bredvid djuret och du kommer att få ett bekräftelsemail.\n\n"
+
+#: includes/class-sponsorship-manager.php:335
+msgid "Best regards,\nThe %s Team"
+msgstr "Med vänliga hälsningar,\nTeamet på %s"
+
+#: includes/class-sponsorship-manager.php:347
+msgid "[%s] Sponsorship Confirmed!"
+msgstr "[%s] Sponsring bekräftad!"
+
+#: includes/class-sponsorship-manager.php:349
+msgid "Dear %s,\n\n"
+msgstr "Bästa %s,\n\n"
+
+#: includes/class-sponsorship-manager.php:350
+msgid "Congratulations! Your sponsorship of %s has been confirmed.\n\n"
+msgstr "Grattis! Din sponsring av %s har bekräftats.\n\n"
+
+#: includes/class-sponsorship-manager.php:351
+msgid "Your name is now displayed next to your sponsored animal on our website. Thank you for supporting our 4H farm and helping us care for our animals during 2026.\n\n"
+msgstr "Ditt namn visas nu bredvid ditt sponsrade djur på vår webbplats. Tack för att du stödjer vår 4H-gård och hjälper oss att ta hand om våra djur under 2026.\n\n"
+
+#: includes/class-sponsorship-manager.php:352
+msgid "You will receive updates about your sponsored animal throughout the year.\n\n"
+msgstr "Du kommer att få uppdateringar om ditt sponsrade djur under året.\n\n"
+
+#: includes/class-sponsorship-manager.php:353
+msgid "Best regards,\nThe %s Team"
+msgstr "Med vänliga hälsningar,\nTeamet på %s"
+
+#: includes/class-sponsorship-manager.php:362
+msgid "Sponsorships"
+msgstr "Sponsringar"
+
+#: includes/class-sponsorship-manager.php:371
+msgid "Sponsorship Statistics"
+msgstr "Sponsringsstatistik"
+
+#: includes/class-sponsorship-manager.php:373
+msgid "Statistics"
+msgstr "Statistik"
+
+#: includes/class-sponsorship-manager.php:400
+msgid "There is %d pending sponsorship payment awaiting verification."
+msgid_plural "There are %d pending sponsorship payments awaiting verification."
+msgstr[0] "Det finns %d väntande sponsringsbetalning som väntar på verifiering."
+msgstr[1] "Det finns %d väntande sponsringsbetalningar som väntar på verifiering."
+
+#: includes/class-sponsorship-manager.php:407
+msgid "Review now"
+msgstr "Granska nu"
+
+#: includes/class-admin.php:84
+msgid "Farm Name"
+msgstr "Gårdnamn"
+
+#: includes/class-admin.php:91
+msgid "Sponsorship Year"
+msgstr "Sponsringsår"
+
+#: includes/class-admin.php:98
+msgid "Currency Symbol"
+msgstr "Valutasymbol"
+
+#: includes/class-admin.php:105
+msgid "SWISH Phone Number"
+msgstr "SWISH-telefonnummer"
+
+#: includes/class-admin.php:112
+msgid "Payment Timeout (Days)"
+msgstr "Betalningstimeout (dagar)"
+
+#: includes/class-admin.php:119
+msgid "QR Code Size (pixels)"
+msgstr "QR-kodstorlek (pixlar)"
+
+#: includes/class-admin.php:126
+msgid "Admin Email"
+msgstr "Admin-e-post"
+
+#: includes/class-admin.php:133
+msgid "Email From Name"
+msgstr "E-post från namn"
+
+#: includes/class-admin.php:140
+msgid "Enable Email Notifications"
+msgstr "Aktivera e-postnotifieringar"
+
+#: includes/class-admin.php:152
+msgid "Sponsorship Settings"
+msgstr "Sponsringsinställningar"
+
+#: includes/class-admin.php:154
+msgid "Settings"
+msgstr "Inställningar"
+
+#: includes/class-admin.php:162
+msgid "Sponsorship Dashboard"
+msgstr "Sponsringsdashboard"
+
+#: includes/class-admin.php:164
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: includes/class-admin.php:181
+msgid "Shortcodes"
+msgstr "Kortkoder"
+
+#: includes/class-admin.php:182
+msgid "Use these shortcodes to display animals and sponsorship forms on your website:"
+msgstr "Använd dessa kortkoder för att visa djur och sponsringsformulär på din webbplats:"
+
+#: includes/class-admin.php:187
+msgid "Shortcode"
+msgstr "Kortkod"
+
+#: includes/class-admin.php:188
+msgid "Description"
+msgstr "Beskrivning"
+
+#: includes/class-admin.php:189
+msgid "Parameters"
+msgstr "Parametrar"
+
+#: includes/class-admin.php:194
+msgid "Display all animals in a grid layout"
+msgstr "Visa alla djur i ett rutnätslayout"
+
+#: includes/class-admin.php:196
+msgid "Animals per page (default: 12)"
+msgstr "Djur per sida (standard: 12)"
+
+#: includes/class-admin.php:197
+msgid "Show sponsored animals (default: yes)"
+msgstr "Visa sponsrade djur (standard: ja)"
+
+#: includes/class-admin.php:202
+msgid "Display sponsorship form for a specific animal"
+msgstr "Visa sponsringsformulär för ett specifikt djur"
+
+#: includes/class-admin.php:204
+msgid "ID of the animal to sponsor"
+msgstr "ID för djuret som ska sponsras"
+
+#: includes/class-admin.php:210
+msgid "SWISH Integration"
+msgstr "SWISH-integration"
+
+#: includes/class-admin.php:211
+msgid "This plugin generates QR codes for SWISH payments. Make sure to:"
+msgstr "Detta tillägg genererar QR-koder för SWISH-betalningar. Se till att:"
+
+#: includes/class-admin.php:213
+msgid "Set your correct SWISH phone number above"
+msgstr "Ange ditt korrekta SWISH-telefonnummer ovan"
+
+#: includes/class-admin.php:214
+msgid "Test payments with small amounts first"
+msgstr "Testa betalningar med små belopp först"
+
+#: includes/class-admin.php:215
+msgid "Manually verify payments in your SWISH app"
+msgstr "Verifiera betalningar manuellt i din SWISH-app"
+
+#: includes/class-admin.php:216
+msgid "Confirm sponsorships in the admin panel after receiving payment"
+msgstr "Bekräfta sponsringar i adminpanelen efter att ha mottagit betalning"
+
+#: includes/class-admin.php:232
+msgid "Total Animals"
+msgstr "Totalt antal djur"
+
+#: includes/class-admin.php:238
+msgid "Sponsored Animals"
+msgstr "Sponsrade djur"
+
+#: includes/class-admin.php:240
+msgid "sponsored"
+msgstr "sponsrade"
+
+#: includes/class-admin.php:245
+msgid "Available Animals"
+msgstr "Tillgängliga djur"
+
+#: includes/class-admin.php:250
+msgid "Total Revenue"
+msgstr "Total intäkt"
+
+#: includes/class-admin.php:255
+msgid "Pending Payments"
+msgstr "Väntande betalningar"
+
+#: includes/class-admin.php:258
+msgid "Review Payments"
+msgstr "Granska betalningar"
+
+#: includes/class-admin.php:264
+msgid "Recent Sponsorships"
+msgstr "Senaste sponsringar"
+
+#: includes/class-admin.php:275
+msgid "Animal"
+msgstr "Djur"
+
+#: includes/class-admin.php:276
+msgid "Sponsor"
+msgstr "Sponsor"
+
+#: includes/class-admin.php:277
+msgid "Type"
+msgstr "Typ"
+
+#: includes/class-admin.php:278
+msgid "Amount"
+msgstr "Belopp"
+
+#: includes/class-admin.php:279
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-admin.php:280
+msgid "Date"
+msgstr "Datum"
+
+#: includes/class-admin.php:295
+msgid "No sponsorships yet."
+msgstr "Inga sponsringar ännu."
+
+#: includes/class-admin.php:301
+msgid "Quick Actions"
+msgstr "Snabbåtgärder"
+
+#: includes/class-admin.php:303
+msgid "Add New Animal"
+msgstr "Lägg till nytt djur"
+
+#: includes/class-admin.php:306
+msgid "Manage Sponsorships"
+msgstr "Hantera sponsringar"
+
+#: includes/class-admin.php:309
+msgid "View Statistics"
+msgstr "Visa statistik"
+
+#: includes/class-admin.php:311
+msgid "Export Data"
+msgstr "Exportera data"
+
+#: includes/class-admin.php:318
+msgid "Export all sponsorship data to CSV?"
+msgstr "Exportera all sponsringsdata till CSV?"
+
+#: includes/class-admin.php:350
+msgid "Please configure your SWISH phone number in the"
+msgstr "Vänligen konfigurera ditt SWISH-telefonnummer i"
+
+#: includes/class-admin.php:352
+msgid "Animal Sponsorship settings"
+msgstr "Djursponsringsinställningar"
+
+#: includes/class-admin.php:416
+msgid "General Settings"
+msgstr "Allmänna inställningar"
+
+#: includes/class-admin.php:421
+msgid "Payment Settings"
+msgstr "Betalningsinställningar"
+
+#: includes/class-admin.php:426
+msgid "Email Settings"
+msgstr "E-postinställningar"
+
+#: includes/class-admin.php:447
+msgid "General plugin settings for your 4H farm."
+msgstr "Allmänna tilläggsinställningar för din 4H-gård."
+
+#: includes/class-admin.php:451
+msgid "Configure SWISH payment settings."
+msgstr "Konfigurera SWISH-betalningsinställningar."
+
+#: includes/class-admin.php:455
+msgid "Email notification settings."
+msgstr "Inställningar för e-postnotifieringar."
+
+#: includes/class-admin.php:477
+msgid "Year Management"
+msgstr "Årshantering"
+
+#: includes/class-admin.php:266
+msgid "Select Year:"
+msgstr "Välj år:"
+
+#: includes/class-admin.php:274
+msgid "Current"
+msgstr "Nuvarande"
+
+#: includes/class-admin.php:280
+msgid "Total Animals (%d)"
+msgstr "Totalt antal djur (%d)"
+
+#: includes/class-admin.php:369
+msgid "Manage Years"
+msgstr "Hantera år"
+
+#: includes/class-admin.php:422
+msgid "Current sponsorship year updated successfully!"
+msgstr "Nuvarande sponsringsår uppdaterat framgångsrikt!"
+
+#: includes/class-admin.php:431
+msgid "Year Management"
+msgstr "Årshantering"
+
+#: includes/class-admin.php:435
+msgid "Current Sponsorship Year"
+msgstr "Nuvarande sponsringsår"
+
+#: includes/class-admin.php:441
+msgid "Active Year"
+msgstr "Aktivt år"
+
+#: includes/class-admin.php:452
+msgid "This is the year that new animals will be assigned to by default and the year shown in the frontend overview."
+msgstr "Detta är året som nya djur kommer att tilldelas som standard och året som visas i frontendöversikten."
+
+#: includes/class-admin.php:457
+msgid "Update Current Year"
+msgstr "Uppdatera nuvarande år"
+
+#: includes/class-admin.php:463
+msgid "Years Overview"
+msgstr "Årsöversikt"
+
+#: includes/class-admin.php:467
+msgid "Year"
+msgstr "År"
+
+#: includes/class-admin.php:474
+msgid "Progress"
+msgstr "Framsteg"
+
+#: includes/class-admin.php:475
+msgid "Actions"
+msgstr "Åtgärder"
+
+#: includes/class-admin.php:483
+msgid "Current"
+msgstr "Nuvarande"
+
+#: includes/class-admin.php:496
+msgid "View Dashboard"
+msgstr "Visa dashboard"
+
+#: includes/class-admin.php:499
+msgid "View Frontend"
+msgstr "Visa frontend"
+
+#: includes/class-admin.php:715
+msgid "The current year for new sponsorships. This affects which animals are shown by default."
+msgstr "Det nuvarande året för nya sponsringar. Detta påverkar vilka djur som visas som standard."
+
+#: includes/class-admin.php:477
+msgid "Enable"
+msgstr "Aktivera"
+
+#: templates/animals-grid.php:36
+msgid "Support Our Animals"
+msgstr "Stöd våra djur"
+
+#: templates/animals-grid.php:38
+msgid "Choose an animal to sponsor for 2026. Your contribution helps us provide food, care, and a loving home for these amazing animals at our 4H farm."
+msgstr "Välj ett djur att sponsra för 2026. Ditt bidrag hjälper oss att ge mat, vård och ett kärleksfullt hem åt dessa fantastiska djur på vår 4H-gård."
+
+#: templates/animals-grid.php:47
+msgid "Species:"
+msgstr "Art:"
+
+#: templates/animals-grid.php:49
+msgid "All Species"
+msgstr "Alla arter"
+
+#: templates/animals-grid.php:57
+msgid "Availability:"
+msgstr "Tillgänglighet:"
+
+#: templates/animals-grid.php:59
+msgid "All Animals"
+msgstr "Alla djur"
+
+#: templates/animals-grid.php:60
+msgid "Available for Sponsorship"
+msgstr "Tillgänglig för sponsring"
+
+#: templates/animals-grid.php:61
+msgid "Already Sponsored"
+msgstr "Redan sponsrad"
+
+#: templates/animals-grid.php:66
+msgid "Sort by:"
+msgstr "Sortera efter:"
+
+#: templates/animals-grid.php:68
+msgid "Name (A-Z)"
+msgstr "Namn (A-Ö)"
+
+#: templates/animals-grid.php:69
+msgid "Name (Z-A)"
+msgstr "Namn (Ö-A)"
+
+#: templates/animals-grid.php:70
+msgid "Price (Low to High)"
+msgstr "Pris (låg till hög)"
+
+#: templates/animals-grid.php:71
+msgid "Price (High to Low)"
+msgstr "Pris (hög till låg)"
+
+#: templates/animals-grid.php:76
+msgid "Reset Filters"
+msgstr "Återställ filter"
+
+#: templates/animals-grid.php:108
+msgid "No Image"
+msgstr "Ingen bild"
+
+#: templates/animals-grid.php:113
+msgid "Sponsored"
+msgstr "Sponsrad"
+
+#: templates/animals-grid.php:117
+msgid "Available"
+msgstr "Tillgänglig"
+
+#: templates/animals-grid.php:129
+msgid "Species:"
+msgstr "Art:"
+
+#: templates/animals-grid.php:136
+msgid "Age:"
+msgstr "Ålder:"
+
+#: templates/animals-grid.php:146
+msgid "for 2026"
+msgstr "för 2026"
+
+#: templates/animals-grid.php:152
+msgid "Proudly sponsored by %s"
+msgstr "Stolt sponsrad av %s"
+
+#: templates/animals-grid.php:159
+msgid "Individual Sponsor"
+msgstr "Privatperson"
+
+#: templates/animals-grid.php:160
+msgid "Family Sponsor"
+msgstr "Familj"
+
+#: templates/animals-grid.php:161
+msgid "Corporate Sponsor"
+msgstr "Företagssponsor"
+
+#: templates/animals-grid.php:169
+msgid "Thank you for your support!"
+msgstr "Tack för ditt stöd!"
+
+#: templates/animals-grid.php:180
+msgid "Sponsor This Animal"
+msgstr "Sponsra detta djur"
+
+#: templates/animals-grid.php:184
+msgid "Learn More"
+msgstr "Läs mer"
+
+#: templates/animals-grid.php:194
+msgid "Load More Animals"
+msgstr "Ladda fler djur"
+
+#: templates/animals-grid.php:202
+msgid "Total Animals"
+msgstr "Totalt antal djur"
+
+#: templates/animals-grid.php:206
+msgid "Sponsored"
+msgstr "Sponsrade"
+
+#: templates/animals-grid.php:210
+msgid "Available"
+msgstr "Tillgängliga"
+
+#: templates/animals-grid.php:214
+msgid "Sponsored"
+msgstr "Sponsrade"
+
+#: templates/animals-grid.php:223
+msgid "No Animals Available"
+msgstr "Inga djur tillgängliga"
+
+#: templates/animals-grid.php:224
+msgid "We don't have any animals available for sponsorship at the moment. Please check back soon!"
+msgstr "Vi har inga djur tillgängliga för sponsring just nu. Vänligen kom tillbaka snart!"
+
+#: templates/animals-grid.php:233
+msgid "Sponsor an Animal"
+msgstr "Sponsra ett djur"
+
+#: templates/animals-grid.php:247
+msgid "Sponsorship Type"
+msgstr "Sponsringstyp"
+
+#: templates/animals-grid.php:250
+msgid "Individual"
+msgstr "Privatperson"
+
+#: templates/animals-grid.php:252
+msgid "Personal sponsorship"
+msgstr "Personlig sponsring"
+
+#: templates/animals-grid.php:257
+msgid "Family"
+msgstr "Familj"
+
+#: templates/animals-grid.php:259
+msgid "Family sponsorship"
+msgstr "Familjesponsring"
+
+#: templates/animals-grid.php:264
+msgid "Company"
+msgstr "Företag"
+
+#: templates/animals-grid.php:266
+msgid "Corporate sponsorship"
+msgstr "Företagssponsring"
+
+#: templates/animals-grid.php:273
+msgid "Contact Information"
+msgstr "Kontaktinformation"
+
+#: templates/animals-grid.php:277
+msgid "Full Name"
+msgstr "Fullständigt namn"
+
+#: templates/animals-grid.php:279
+msgid "Enter your full name"
+msgstr "Ange ditt fullständiga namn"
+
+#: templates/animals-grid.php:284
+msgid "Company Name"
+msgstr "Företagsnamn"
+
+#: templates/animals-grid.php:286
+msgid "Enter company name"
+msgstr "Ange företagsnamn"
+
+#: templates/animals-grid.php:291
+msgid "Email Address"
+msgstr "E-postadress"
+
+#: templates/animals-grid.php:293
+msgid "your@email.com"
+msgstr "din@epost.se"
+
+#: templates/animals-grid.php:298
+msgid "Phone Number"
+msgstr "Telefonnummer"
+
+#: templates/animals-grid.php:300
+msgid "070-123 45 67"
+msgstr "070-123 45 67"
+
+#: templates/animals-grid.php:306
+msgid "Message (Optional)"
+msgstr "Meddelande (valfritt)"
+
+#: templates/animals-grid.php:308
+msgid "Why do you want to sponsor this animal?"
+msgstr "Varför vill du sponsra detta djur?"
+
+#: templates/animals-grid.php:310
+msgid "Tell us about your motivation for sponsoring..."
+msgstr "Berätta om din motivation för att sponsra..."
+
+#: templates/animals-grid.php:320
+msgid "I agree to sponsor this animal for 2026 and understand that payment via SWISH is required to complete the sponsorship. I have read and agree to the %s."
+msgstr "Jag går med på att sponsra detta djur för 2026 och förstår att betalning via SWISH krävs för att slutföra sponsringen. Jag har läst och godkänner %s."
+
+#: templates/animals-grid.php:321
+msgid "terms and conditions"
+msgstr "villkoren"
+
+#: templates/animals-grid.php:328
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: templates/animals-grid.php:331
+msgid "Submit Sponsorship Request"
+msgstr "Skicka sponsringsförfrågan"
+
+#: templates/animals-grid.php:332
+msgid "Submitting..."
+msgstr "Skickar..."
+
+#: includes/class-public.php:111
+msgid "Sponsorship Request Submitted!"
+msgstr "Sponsringsförfrågan skickad!"
+
+#: includes/class-public.php:115
+msgid "Thank you %s for your interest in sponsoring %s!"
+msgstr "Tack %s för ditt intresse att sponsra %s!"
+
+#: includes/class-public.php:120
+msgid "Complete Your Payment"
+msgstr "Slutför din betalning"
+
+#: includes/class-public.php:130
+msgid "Scan QR Code with SWISH"
+msgstr "Skanna QR-kod med SWISH"
+
+#: includes/class-public.php:131
+msgid "SWISH QR Code"
+msgstr "SWISH QR-kod"
+
+#: includes/class-public.php:134
+msgid "Pay with SWISH App"
+msgstr "Betala med SWISH-appen"
+
+#: includes/class-public.php:140
+msgid "Or Pay Manually"
+msgstr "Eller betala manuellt"
+
+#: includes/class-public.php:143
+msgid "Phone Number:"
+msgstr "Telefonnummer:"
+
+#: includes/class-public.php:147
+msgid "Amount:"
+msgstr "Belopp:"
+
+#: includes/class-public.php:151
+msgid "Message:"
+msgstr "Meddelande:"
+
+#: includes/class-public.php:158
+msgid "Payment Instructions"
+msgstr "Betalningsinstruktioner"
+
+#: includes/class-public.php:167
+msgid "Important:"
+msgstr "Viktigt:"
+
+#: includes/class-public.php:168
+msgid "Your sponsorship will be confirmed once we verify your payment. You will receive a confirmation email when the payment is processed."
+msgstr "Din sponsring kommer att bekräftas när vi verifierat din betalning. Du kommer att få ett bekräftelsemail när betalningen har behandlats."
+
+#: assets/js/public.js:554
+msgid "Sponsorship request submitted successfully!"
+msgstr "Sponsringsförfrågan skickad framgångsrikt!"
+
+#: assets/js/public.js:536
+msgid "Animal ID is required."
+msgstr "Djur-ID krävs."
+
+#: assets/js/public.js:545
+msgid "Animal not found."
+msgstr "Djur hittades inte."
+
+#: assets/js/public.js:550
+msgid "This animal is already sponsored."
+msgstr "Detta djur är redan sponsrat."
+
+#: assets/js/public.js:555
+msgid "for 2026"
+msgstr "för 2026"
+
+#: templates/animals-overview.php:44
+msgid "Animal Sponsorship Overview - %d"
+msgstr "Djursponsringsöversikt - %d"
+
+#: templates/animals-overview.php:47
+msgid "Support our 4H farm by sponsoring an animal for %d. Each sponsorship helps provide food, care, and a loving home for our animals throughout the year."
+msgstr "Stöd vår 4H-gård genom att sponsra ett djur för %d. Varje sponsring hjälper till att ge mat, vård och ett kärleksfullt hem åt våra djur under hela året."
+
+#: templates/animals-overview.php:53
+msgid "Select Year:"
+msgstr "Välj år:"
+
+#: templates/animals-overview.php:110
+msgid "%d of %d animals sponsored for %d"
+msgstr "%d av %d djur sponsrade för %d"
+
+#: templates/animals-overview.php:193
+msgid "No Image"
+msgstr "Ingen bild"
+
+#: templates/animals-overview.php:298
+msgid "No animals found"
+msgstr "Inga djur hittades"
+
+#: templates/animals-overview.php:299
+msgid "Try adjusting your filters to see more animals."
+msgstr "Prova att justera dina filter för att se fler djur."
+
+#: templates/animals-overview.php:306
+msgid "No animals available for %d"
+msgstr "Inga djur tillgängliga för %d"
+
+#: templates/animals-overview.php:307
+msgid "Animals for this year have not been added yet. Please check back later or select a different year."
+msgstr "Djur för detta år har inte lagts till än. Vänligen kom tillbaka senare eller välj ett annat år."
+
+#: templates/animals-overview.php:310
+msgid "View %d Animals"
+msgstr "Visa %d djur"
+
+#: templates/animals-overview.php:318
+msgid "Help Us Care for Our Animals"
+msgstr "Hjälp oss ta hand om våra djur"
+
+#: templates/animals-overview.php:320
+msgid "Your sponsorship makes a real difference in the lives of our animals. For just the cost of their yearly care, you can ensure an animal has food, shelter, and love throughout %d."
+msgstr "Din sponsring gör verklig skillnad i våra djurs liv. För bara kostnaden för deras årsvård kan du säkerställa att ett djur har mat, skydd och kärlek under hela %d."
+
+#: templates/animals-overview.php:325
+msgid "%d animal still needs a sponsor!"
+msgid_plural "%d animals still need sponsors!"
+msgstr[0] "%d djur behöver fortfarande en sponsor!"
+msgstr[1] "%d djur behöver fortfarande sponsorer!"
+
+#: templates/animals-overview.php:331
+msgid "🎉 All animals are sponsored! Thank you for your amazing support!"
+msgstr "🎉 Alla djur är sponsrade! Tack för ert fantastiska stöd!"
+
+#: templates/animals-overview.php:243
+msgid "Individual Sponsor"
+msgstr "Privatperson"
+
+#: templates/animals-overview.php:244
+msgid "Family Sponsor"
+msgstr "Familj"
+
+#: templates/animals-overview.php:245
+msgid "Corporate Sponsor"
+msgstr "Företagssponsor"
+
+#: templates/animals-overview.php:253
+msgid "Sponsor Now"
+msgstr "Sponsra nu"
+
+#: templates/sponsorship-modal.php:112
+msgid "I agree to sponsor this animal for %d and understand that payment via SWISH is required to complete the sponsorship. I have read and agree to the %s."
+msgstr "Jag går med på att sponsra detta djur för %d och förstår att betalning via SWISH krävs för att slutföra sponsringen. Jag har läst och godkänner %s."
+
+#: assets/js/public.js:555
+msgstr "för 2026"

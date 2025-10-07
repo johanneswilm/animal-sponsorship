@@ -1,0 +1,201 @@
+# WordPress Plugin .gitignore
+# =========================
+
+# WordPress core files (if developing within a WordPress installation)
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/backup-db/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/blogs.dir/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/wp-cache-config.php
+wp-content/cache/
+wp-content/cache/supercache/
+
+# WordPress debug logs
+debug.log
+error.log
+*.log
+
+# Plugin-specific build and distribution files
+build/
+dist/
+*.zip
+*.tar.gz
+*.rar
+
+# Development and IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.editorconfig
+.phpstorm.meta.php
+
+# Node.js and npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.npm
+.node_repl_history
+
+# Composer
+vendor/
+composer.lock
+composer.phar
+
+# Environment and configuration files
+.env
+.envrc
+.env.local
+.env.development
+.env.test
+.env.production
+wp-config-local.php
+local-config.php
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Icon?
+desktop.ini
+
+# Editor backup and swap files
+*~
+*.swp
+*.swo
+.tmp*
+*.tmp
+*.bak
+*.backup
+*.orig
+*.save
+
+# Cache and temporary files
+tmp/
+temp/
+cache/
+.sass-cache/
+.cache/
+*.cache
+
+# Test files and coverage reports
+tests/coverage/
+phpunit.xml
+.phpunit.result.cache
+coverage/
+.nyc_output/
+
+# Translation files (generated)
+*.mo
+!languages/*.mo
+
+# Minified files (if auto-generated)
+*.min.css
+*.min.js
+# Uncomment if you want to ignore all minified files:
+# assets/css/*.min.css
+# assets/js/*.min.js
+
+# Source maps
+*.map
+
+# Database files
+*.sql
+*.sqlite
+*.db
+
+# Archive files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Grunt intermediate storage
+.grunt
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+
+# Webpack build files
+webpack-stats.json
+
+# Local development files
+local.php
+local-config.php
+
+# Plugin-specific ignores
+# Add any plugin-specific files here
+
+# Security keys and sensitive data
+auth.json
+secrets.json
+private.key
+*.pem
+
+# Backup files from text editors
+*~
+\#*\#
+.\#*
+
+# Patch files
+*.patch
+*.diff
+
+# Runtime configuration files
+.htaccess.bak
+
+# WordPress specific
+wp-content/debug.log
+wp-content/uploads/
+sitemap.xml
+sitemap.xml.gz
+
+# Plugin development
+*.orig
+.phpcs.xml
+phpcs.xml
+phpmd.xml
